@@ -1,0 +1,19 @@
+{
+  "source": "Copernicus Data Space Ecosystem — CSV Catalogue API",
+  "url": "https://api.csv.dataspace.copernicus.eu/odata/v1/Csvs(47058c8d-4cdc-4786-8267-703e31729774)/$value",
+  "metadataUrl": "https://api.csv.dataspace.copernicus.eu/odata/v1/Csvs(47058c8d-4cdc-4786-8267-703e31729774)",
+  "documentation": "https://documentation.dataspace.copernicus.eu/APIs/CSVCatalogueAPI.html",
+  "id": "47058c8d-4cdc-4786-8267-703e31729774",
+  "displayName": "S6A_20261121_COPERNICUS_catalogue_20261129.csv",
+  "collection": "Sentinel-6",
+  "contentDate": "2026-11-21",
+  "firstPublishedDate": "2026-11-22",
+  "createdDate": "2026-11-29",
+  "lastModified": "2026-11-22",
+  "format": "CSV, semicolon-delimited",
+  "fileSizeBytes": 67543,
+  "publishedSha256": "c2d624eeaf6c449b1225e0dc3ae54a0f0cc566c47611c4938db4510cec8bf5aa",
+  "calculatedSha256": "c2d624eeaf6c449b1225e0dc3ae54a0f0cc566c47611c4938db4510cec8bf5aa",
+  "retrievedAtIso": "2026-11-29T09:59:04.894Z",
+  "scope": "The digest covers this catalogue file only, not the individual products it lists (whose MD5 values are columns in the file)."
+}

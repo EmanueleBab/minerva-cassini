@@ -1,0 +1,10 @@
+{
+  "retrievedIso": "2026-11-28T18:23:31.561Z",
+  "sourceUrl": "https://www.gsc-europa.eu/system-service-status/constellation-information",
+  "datasetIdentifier": "GSC constellation status table, 32 satellites (machine-transcribed from the page by server/data/gscStatus.ts)",
+  "licence": "GSC website content; see https://www.gsc-europa.eu/legal-notice (free use with acknowledgement of the source)",
+  "notes": "Status at retrieval time only",
+  "sha256": "185b5e3e220d9cc22091b6f0dfee171fa4a2ecd1b2b615e5b039b13895dec459",
+  "bytes": 5827,
+  "scenarioEpochIso": "2026-11-27T10:00:00.000Z"
+}

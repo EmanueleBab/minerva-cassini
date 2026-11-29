@@ -1,0 +1,290 @@
+[
+  {
+    "svid": 11,
+    "satelliteName": "GSAT0101",
+    "clock": "RAFS",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 12,
+    "satelliteName": "GSAT0102",
+    "clock": "RAFS",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 19,
+    "satelliteName": "GSAT0103",
+    "clock": "RAFS",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 18,
+    "satelliteName": "GSAT0201",
+    "clock": "PHM",
+    "status": "NOT USABLE",
+    "activeNagu": "2021008",
+    "naguType": "GENERAL",
+    "naguSubject": "GSAT0201 AND GSAT0202 UNAVAILABLE"
+  },
+  {
+    "svid": 14,
+    "satelliteName": "GSAT0202",
+    "clock": "RAFS",
+    "status": "NOT USABLE",
+    "activeNagu": "2021008",
+    "naguType": "GENERAL",
+    "naguSubject": "GSAT0201 AND GSAT0202 UNAVAILABLE"
+  },
+  {
+    "svid": 26,
+    "satelliteName": "GSAT0203",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 22,
+    "satelliteName": "GSAT0204",
+    "clock": "RAFS",
+    "status": "NOT USABLE",
+    "activeNagu": "2017045",
+    "naguType": "GENERAL",
+    "naguSubject": "GSAT0204 REMOVED FROM ACTIVE SERVICE ON 2017-12-08 UNTIL FURTHER NOTICE FOR CONSTELLATION MANAGEMENT PURPOSES"
+  },
+  {
+    "svid": 30,
+    "satelliteName": "GSAT0206",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 7,
+    "satelliteName": "GSAT0207",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 8,
+    "satelliteName": "GSAT0208",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 9,
+    "satelliteName": "GSAT0209",
+    "clock": "RAFS",
+    "status": "NOT USABLE",
+    "activeNagu": "2026048",
+    "naguType": "UNP_UNUFN",
+    "naguSubject": "UNAVAILABLE FROM 2026-11-17 UNTIL FURTHER NOTICE"
+  },
+  {
+    "svid": 1,
+    "satelliteName": "GSAT0210",
+    "clock": "RAFS",
+    "status": "NOT USABLE",
+    "activeNagu": "2023048",
+    "naguType": "GENERAL",
+    "naguSubject": "GSAT0210 REMOVED FROM ACTIVE SERVICE"
+  },
+  {
+    "svid": 2,
+    "satelliteName": "GSAT0211",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 3,
+    "satelliteName": "GSAT0212",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 4,
+    "satelliteName": "GSAT0213",
+    "clock": "RAFS",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 5,
+    "satelliteName": "GSAT0214",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 21,
+    "satelliteName": "GSAT0215",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 25,
+    "satelliteName": "GSAT0216",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 27,
+    "satelliteName": "GSAT0217",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 31,
+    "satelliteName": "GSAT0218",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 36,
+    "satelliteName": "GSAT0219",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 13,
+    "satelliteName": "GSAT0220",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 15,
+    "satelliteName": "GSAT0221",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 33,
+    "satelliteName": "GSAT0222",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 34,
+    "satelliteName": "GSAT0223",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 10,
+    "satelliteName": "GSAT0224",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 29,
+    "satelliteName": "GSAT0225",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 23,
+    "satelliteName": "GSAT0226",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 6,
+    "satelliteName": "GSAT0227",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 16,
+    "satelliteName": "GSAT0232",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 28,
+    "satelliteName": "GSAT0233",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  },
+  {
+    "svid": 32,
+    "satelliteName": "GSAT0234",
+    "clock": "PHM",
+    "status": "USABLE",
+    "activeNagu": null,
+    "naguType": null,
+    "naguSubject": null
+  }
+]

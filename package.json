@@ -1,0 +1,65 @@
+{
+  "name": "minerva",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MINERVA — Satellite Communications Cyber Resilience Simulation Platform",
+  "type": "module",
+  "engines": {
+    "node": ">=24.7.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "start": "node server/http/server.ts",
+    "dev": "node scripts/build.ts && node server/http/server.ts",
+    "test": "node --test --test-reporter=spec tests/*.test.ts",
+    "test:ui": "node tests/ui/smoke.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck:web": "tsc -p tsconfig.web.json --noEmit",
+    "assess": "node scripts/assess.ts",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "fetch-data": "node scripts/fetch-data.ts",
+    "fetch-basemap": "node scripts/fetch-basemap.ts",
+    "demo:ui": "node tests/ui/demo.ts",
+    "fetch-era5": "node scripts/fetch-era5.ts",
+    "cache-imagery": "node scripts/cache-imagery.ts",
+    "fetch-era5-cloud": "node scripts/fetch-era5-cloud.ts",
+    "fetch-era5-surface": "node scripts/fetch-era5-surface.ts",
+    "fetch-catalogue": "node scripts/fetch-catalogue.ts",
+    "pitch-screenshot": "node scripts/pitch-screenshot.ts"
+  },
+  "dependencies": {
+    "@protomaps/basemaps": "5.7.2",
+    "@xyflow/react": "^12.12.1",
+    "cesium": "1.147.0",
+    "d3-geo": "3.1.1",
+    "geotiff": "3.0.5",
+    "maplibre-gl": "6.20.0",
+    "pmtiles": "4.5.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "satellite.js": "7.2.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/d3-geo": "3.1.1",
+    "@types/geojson": "7946.0.16",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.14.0",
+    "playwright": "1.63.0",
+    "prettier": "3.6.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

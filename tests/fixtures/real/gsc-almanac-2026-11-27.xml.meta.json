@@ -1,0 +1,9 @@
+{
+  "retrievedIso": "2026-11-28T18:23:31.336Z",
+  "sourceUrl": "https://www.gsc-europa.eu/sites/default/files/sites/all/files/2026-11-27.xml",
+  "datasetIdentifier": "GSC Galileo almanac 2026-11-27 (issueDate 2026-11-27T09:59:59.0Z, 28 SV)",
+  "licence": "GSC website content; see https://www.gsc-europa.eu/legal-notice (free use with acknowledgement of the source)",
+  "sha256": "603629af5814e52614851631e626d6f1e5ccf34a54013febbe0671cb2e1fb087",
+  "bytes": 29451,
+  "scenarioEpochIso": "2026-11-27T10:00:00.000Z"
+}

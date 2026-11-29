@@ -1,0 +1,9 @@
+dist/
+data/
+node_modules/
+package-lock.json
+tests/fixtures/
+tests/ui/screenshots/
+docs/screenshots/
+*.md
+.github/

@@ -1,0 +1,8 @@
+node_modules/
+*.log
+tests/ui/screenshots/
+data/**/*
+!data/README.md
+report.md
+dist/
+evidence-pack.html

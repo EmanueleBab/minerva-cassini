@@ -1,0 +1,8 @@
+node_modules
+dist
+data
+.git
+tests/ui/screenshots
+report.md
+evidence-pack.html
+minerva.tgz
